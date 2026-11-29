@@ -651,6 +651,7 @@ window.INDEX_PDF = {
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
     "Problème d'analyse.pdf",
     "Problème de révision.pdf",
+    "Problème_de_synthèse___Des_variables_discrètes__MP__aux_lois_continues__BG2_.pdf",
     "barème_ds_1 du 03_11_2026.pdf",
     "barème_ds__21_10_2026.pdf",
     "corrigé_dm .pdf",
@@ -2158,6 +2159,9 @@ window.INDEX_PDF = {
     "Sommation_des_relations_de_comparaison.pdf",
     "Théorèmes_des_valeurs_initiale_et_finale.pdf",
     "Équation_différentielle_vérifiée_par_le_wronskien.pdf"
+  ],
+  "PC_PT/Cours/Cours de Maths BG 2": [
+    "Cours de Maths BG 2.pdf"
   ],
   "PC_PT/Devoirs/dm 1": [
     "Corrigé.pdf",
@@ -4137,6 +4141,7 @@ window.INDEX_PDF_ALT = {
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
     "Problème d'analyse.pdf",
     "Problème de révision.pdf",
+    "Problème_de_synthèse___Des_variables_discrètes__MP__aux_lois_continues__BG2_.pdf",
     "barème_ds_1 du 03_11_2026.pdf",
     "barème_ds__21_10_2026.pdf",
     "corrigé_dm .pdf",
@@ -5644,6 +5649,9 @@ window.INDEX_PDF_ALT = {
     "Sommation_des_relations_de_comparaison.pdf",
     "Théorèmes_des_valeurs_initiale_et_finale.pdf",
     "Équation_différentielle_vérifiée_par_le_wronskien.pdf"
+  ],
+  "./PC_PT/Cours/Cours de Maths BG 2": [
+    "Cours de Maths BG 2.pdf"
   ],
   "./PC_PT/Devoirs/dm 1": [
     "Corrigé.pdf",
