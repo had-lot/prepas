@@ -679,6 +679,10 @@ window.INDEX_PDF = {
     "ds_21_10_2026.pdf",
     "Étude_de_deux_séries_de_fonctions l'une alternée.pdf"
   ],
+  "Maths_1/Devoirs/ds 9": [
+    "Corrigé.pdf",
+    "Sujet.pdf"
+  ],
   "Maths_1/Devoirs/dm 11": [
     "Énoncé_et_corrigé_du_DL3.pdf"
   ],
@@ -4193,6 +4197,10 @@ window.INDEX_PDF_ALT = {
     "ds_1_03 Novembre_2026.pdf",
     "ds_21_10_2026.pdf",
     "Étude_de_deux_séries_de_fonctions l'une alternée.pdf"
+  ],
+  "./Maths_1/Devoirs/ds 9": [
+    "Corrigé.pdf",
+    "Sujet.pdf"
   ],
   "./Maths_1/Devoirs/dm 11": [
     "Énoncé_et_corrigé_du_DL3.pdf"
