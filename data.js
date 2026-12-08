@@ -229,6 +229,7 @@ window.INDEX_PDF = {
     "Corrigé_examen_1_PTSI.pdf",
     "Corrigé_examen_de_révision.pdf",
     "Devoir_de_maison_PTSI_PCSI.pdf",
+    "Devoir_à_domicile corrigé_PTSI_PCSI.pdf",
     "Examen_1_PTSI.pdf",
     "Examen_de_révision_PCSI_PTSI.pdf",
     "corrigé_ds_1.pdf",
@@ -2235,6 +2236,7 @@ window.INDEX_PDF = {
   "PC_PT/Devoirs/2026_2027": [
     "Corrigé ds 1.pdf",
     "Corrigé_du_PC_PT.pdf",
+    "Devoir_à_domicile_de_Mathématiques_PC_PT.pdf",
     "Problème_de_Synthèse_PC_PT.pdf",
     "corrigé_dm_1_pc_pt.pdf",
     "dm_1_pc.pdf",
@@ -3774,6 +3776,7 @@ window.INDEX_PDF_ALT = {
     "Corrigé_examen_1_PTSI.pdf",
     "Corrigé_examen_de_révision.pdf",
     "Devoir_de_maison_PTSI_PCSI.pdf",
+    "Devoir_à_domicile corrigé_PTSI_PCSI.pdf",
     "Examen_1_PTSI.pdf",
     "Examen_de_révision_PCSI_PTSI.pdf",
     "corrigé_ds_1.pdf",
@@ -5780,6 +5783,7 @@ window.INDEX_PDF_ALT = {
   "./PC_PT/Devoirs/2026_2027": [
     "Corrigé ds 1.pdf",
     "Corrigé_du_PC_PT.pdf",
+    "Devoir_à_domicile_de_Mathématiques_PC_PT.pdf",
     "Problème_de_Synthèse_PC_PT.pdf",
     "corrigé_dm_1_pc_pt.pdf",
     "dm_1_pc.pdf",
