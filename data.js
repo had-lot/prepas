@@ -632,6 +632,10 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 12": [
+    "Corrigé.pdf",
+    "Énoncé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 11": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -4180,6 +4184,10 @@ window.INDEX_PDF_ALT = {
     "Énoncé.pdf"
   ],
   "./Maths_1/Devoirs/concours_blanc/cb 6": [
+    "Corrigé.pdf",
+    "Énoncé.pdf"
+  ],
+  "./Maths_1/Devoirs/concours_blanc/cb 12": [
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
