@@ -234,6 +234,7 @@ window.INDEX_PDF = {
     "Examen_1_PTSI.pdf",
     "Examen_de_révision_PCSI_PTSI.pdf",
     "corrigé_ds_1.pdf",
+    "dm_3 corrigé.pdf",
     "ds_1.pdf",
     "ds_1_du__03_11_2026.pdf"
   ],
@@ -2257,6 +2258,7 @@ window.INDEX_PDF = {
     "corrigé_dm_1_pc_pt.pdf",
     "dm_1_pc.pdf",
     "dm_2 corrigé.pdf",
+    "dm_3 corrigé.pdf",
     "ds 1.pdf"
   ],
   "PC_PT/Archives/TD": [
@@ -3802,6 +3804,7 @@ window.INDEX_PDF_ALT = {
     "Examen_1_PTSI.pdf",
     "Examen_de_révision_PCSI_PTSI.pdf",
     "corrigé_ds_1.pdf",
+    "dm_3 corrigé.pdf",
     "ds_1.pdf",
     "ds_1_du__03_11_2026.pdf"
   ],
@@ -5825,6 +5828,7 @@ window.INDEX_PDF_ALT = {
     "corrigé_dm_1_pc_pt.pdf",
     "dm_1_pc.pdf",
     "dm_2 corrigé.pdf",
+    "dm_3 corrigé.pdf",
     "ds 1.pdf"
   ],
   "./PC_PT/Archives/TD": [
