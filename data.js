@@ -1713,6 +1713,7 @@ window.INDEX_PDF = {
     "Corrigé_ds_1_Algèbre.pdf",
     "Corrigé_ds_n___1_le_06_11_2026.pdf",
     "Examen d'algèbre avec un peu d'analyse .pdf",
+    "Examen du 11_12_2026 corrigé.pdf",
     "dm_1_algèbre_15_11_2026.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
     "ds_n___1_le_06_11_2026.pdf"
@@ -2723,6 +2724,7 @@ window.INDEX_PDF = {
     "Corrigé_du_dm_5.pdf",
     "Corrigé_du_problème___Théorèmes_de_Sylow.pdf",
     "Corrigé_du_problème_sur_les_anneaux.pdf",
+    "Examen du 11_12_2026 corrigé.pdf",
     "Problème_sur_les_anneaux.pdf",
     "Sujet_de_révision_de_Maths_2_MP.pdf",
     "Théorèmes_de_Sylow .pdf",
@@ -5294,6 +5296,7 @@ window.INDEX_PDF_ALT = {
     "Corrigé_ds_1_Algèbre.pdf",
     "Corrigé_ds_n___1_le_06_11_2026.pdf",
     "Examen d'algèbre avec un peu d'analyse .pdf",
+    "Examen du 11_12_2026 corrigé.pdf",
     "dm_1_algèbre_15_11_2026.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
     "ds_n___1_le_06_11_2026.pdf"
@@ -6304,6 +6307,7 @@ window.INDEX_PDF_ALT = {
     "Corrigé_du_dm_5.pdf",
     "Corrigé_du_problème___Théorèmes_de_Sylow.pdf",
     "Corrigé_du_problème_sur_les_anneaux.pdf",
+    "Examen du 11_12_2026 corrigé.pdf",
     "Problème_sur_les_anneaux.pdf",
     "Sujet_de_révision_de_Maths_2_MP.pdf",
     "Théorèmes_de_Sylow .pdf",
