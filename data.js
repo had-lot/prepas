@@ -197,6 +197,7 @@ window.INDEX_PDF = {
     "DS_EVN.pdf",
     "Deux_séries_de_fonctions_trigonométriques_jumelles_traitées_indépendamment.pdf",
     "Devoir personnel corrigé .pdf",
+    "Facettes méconnues de la fonction Zêta de Riemann.pdf",
     "Problème corrigé sur les séries de Lambert.pdf",
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
     "Problème d'analyse.pdf",
@@ -311,6 +312,9 @@ window.INDEX_PDF = {
     "Exercice_sur_la_topologie_produit .pdf",
     "Exercice_sur_les_evn.pdf",
     "Exercice_sur_les_suites_de_fonctions .pdf"
+  ],
+  "Maths_1/Archives/Devoirs": [
+    "Problème de synthèse .pdf"
   ],
   "Maths_1/Archives/Devoirs/ds_3_2025_2026": [
     "Corrigé.pdf",
@@ -3802,6 +3806,7 @@ window.INDEX_PDF_ALT = {
     "DS_EVN.pdf",
     "Deux_séries_de_fonctions_trigonométriques_jumelles_traitées_indépendamment.pdf",
     "Devoir personnel corrigé .pdf",
+    "Facettes méconnues de la fonction Zêta de Riemann.pdf",
     "Problème corrigé sur les séries de Lambert.pdf",
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
     "Problème d'analyse.pdf",
@@ -3916,6 +3921,9 @@ window.INDEX_PDF_ALT = {
     "Exercice_sur_la_topologie_produit .pdf",
     "Exercice_sur_les_evn.pdf",
     "Exercice_sur_les_suites_de_fonctions .pdf"
+  ],
+  "./Maths_1/Archives/Devoirs": [
+    "Problème de synthèse .pdf"
   ],
   "./Maths_1/Archives/Devoirs/ds_3_2025_2026": [
     "Corrigé.pdf",
