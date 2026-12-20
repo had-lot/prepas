@@ -43,8 +43,8 @@ def generer_sitemap():
 
     # Assembler le fichier XML final
     contenu_xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
-    contenu_xml += '<urlset xmlns="http://sitemaps.org">\n'
-    contenu_xml += "\n".join(urls)
+   contenu_xml += '<urlset xmlns="http://sitemaps.org">\n'
+contenu_xml += "\n".join(urls)
     contenu_xml += "\n</urlset>\n"
 
     with open(FICHIER_SORTIE, "w", encoding="utf-8") as f:
