@@ -89,6 +89,10 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 18": [
+    "Corrigé.pdf",
+    "Énoncé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 11": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -205,11 +209,13 @@ window.INDEX_PDF = {
     "Problème d'analyse.pdf",
     "Problème de recherche Autour_de_préfixe_semi .pdf",
     "Problème de révision.pdf",
+    "Problème d’Analyse — Intégrales à paramètre et séries entières.pdf",
     "Problème_de_Synthèse_MP.pdf",
     "Problème_de_synthèse___Des_variables_discrètes__MP__aux_lois_continues__BG2_.pdf",
     "Problème_de_synthèse___Topologie__Suites_et_Séries_de_fonctions .pdf",
     "Quelques démonstations de la formule de Stirling.pdf",
     "Sujet_de_révision_suites_et_séries_de_fonctions.pdf",
+    "Sur les pas de Karl Weierstrass.pdf",
     "Théorème des résidus et applications.pdf",
     "barème_ds_1 du 03_11_2026.pdf",
     "barème_ds__21_10_2026.pdf",
@@ -3702,6 +3708,10 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 18": [
+    "Corrigé.pdf",
+    "Énoncé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 11": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -3818,11 +3828,13 @@ window.INDEX_PDF_ALT = {
     "Problème d'analyse.pdf",
     "Problème de recherche Autour_de_préfixe_semi .pdf",
     "Problème de révision.pdf",
+    "Problème d’Analyse — Intégrales à paramètre et séries entières.pdf",
     "Problème_de_Synthèse_MP.pdf",
     "Problème_de_synthèse___Des_variables_discrètes__MP__aux_lois_continues__BG2_.pdf",
     "Problème_de_synthèse___Topologie__Suites_et_Séries_de_fonctions .pdf",
     "Quelques démonstations de la formule de Stirling.pdf",
     "Sujet_de_révision_suites_et_séries_de_fonctions.pdf",
+    "Sur les pas de Karl Weierstrass.pdf",
     "Théorème des résidus et applications.pdf",
     "barème_ds_1 du 03_11_2026.pdf",
     "barème_ds__21_10_2026.pdf",
