@@ -1460,6 +1460,7 @@ window.INDEX_PDF = {
     "dm_3 corrigé.pdf",
     "ds_1_Analyse_16_10_2026.pdf",
     "ds_2_analyse_30_10_2026.pdf",
+    "ds_4_corrigé.pdf",
     "ملاحظة_هامة_جدا.pdf"
   ],
   "MPSI/Analyse/Devoirs/dm 2": [
@@ -1859,6 +1860,7 @@ window.INDEX_PDF = {
     "dm_1_algèbre_15_11_2026.pdf",
     "dm_2 corrigé.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
+    "ds_3_corrigé.pdf",
     "ds_n___1_le_06_11_2026.pdf"
   ],
   "MPSI/Algebre/Devoirs/Devoir_de_recherche_d_algèbre": [
@@ -2012,6 +2014,9 @@ window.INDEX_PDF = {
   ],
   "Maths_2/Devoirs/Concours blanc/cb 6": [
     "cb_6_corrigé.pdf"
+  ],
+  "Maths_2/Devoirs/Concours blanc/cb 9": [
+    "cb_9_corrigé.pdf"
   ],
   "Maths_2/Devoirs/Concours blanc/cb 5": [
     "cb_5_corrigé.pdf"
@@ -5117,6 +5122,7 @@ window.INDEX_PDF_ALT = {
     "dm_3 corrigé.pdf",
     "ds_1_Analyse_16_10_2026.pdf",
     "ds_2_analyse_30_10_2026.pdf",
+    "ds_4_corrigé.pdf",
     "ملاحظة_هامة_جدا.pdf"
   ],
   "./MPSI/Analyse/Devoirs/dm 2": [
@@ -5516,6 +5522,7 @@ window.INDEX_PDF_ALT = {
     "dm_1_algèbre_15_11_2026.pdf",
     "dm_2 corrigé.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
+    "ds_3_corrigé.pdf",
     "ds_n___1_le_06_11_2026.pdf"
   ],
   "./MPSI/Algebre/Devoirs/Devoir_de_recherche_d_algèbre": [
@@ -5669,6 +5676,9 @@ window.INDEX_PDF_ALT = {
   ],
   "./Maths_2/Devoirs/Concours blanc/cb 6": [
     "cb_6_corrigé.pdf"
+  ],
+  "./Maths_2/Devoirs/Concours blanc/cb 9": [
+    "cb_9_corrigé.pdf"
   ],
   "./Maths_2/Devoirs/Concours blanc/cb 5": [
     "cb_5_corrigé.pdf"
