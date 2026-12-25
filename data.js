@@ -85,6 +85,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 27": [
+    "cb_27_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 13": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -211,6 +214,7 @@ window.INDEX_PDF = {
     "Énoncé.pdf"
   ],
   "Maths_1/Devoirs/2026_2027": [
+    "Autour du lemme de Riemann-Lebesgue et de ses applications.pdf",
     "Barème et corrigé examen 08_12_2026.pdf",
     "Comportement asymptotique d’une série alternée.pdf",
     "Corrigé ds 1.pdf",
@@ -2091,7 +2095,8 @@ window.INDEX_PDF = {
     "dm_9 corrigé.pdf",
     "dm___7.pdf",
     "ds_1_Maths_2_MP.pdf",
-    "ds_1_du_06_11_2026.pdf"
+    "ds_1_du_06_11_2026.pdf",
+    "Équations Matricielles_ Réduction et Topologie.pdf"
   ],
   "Maths_2/Devoirs/dm 2": [
     "Corrigé.pdf",
@@ -3756,6 +3761,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 27": [
+    "cb_27_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 13": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -3882,6 +3890,7 @@ window.INDEX_PDF_ALT = {
     "Énoncé.pdf"
   ],
   "./Maths_1/Devoirs/2026_2027": [
+    "Autour du lemme de Riemann-Lebesgue et de ses applications.pdf",
     "Barème et corrigé examen 08_12_2026.pdf",
     "Comportement asymptotique d’une série alternée.pdf",
     "Corrigé ds 1.pdf",
@@ -5762,7 +5771,8 @@ window.INDEX_PDF_ALT = {
     "dm_9 corrigé.pdf",
     "dm___7.pdf",
     "ds_1_Maths_2_MP.pdf",
-    "ds_1_du_06_11_2026.pdf"
+    "ds_1_du_06_11_2026.pdf",
+    "Équations Matricielles_ Réduction et Topologie.pdf"
   ],
   "./Maths_2/Devoirs/dm 2": [
     "Corrigé.pdf",
