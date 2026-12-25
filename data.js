@@ -117,6 +117,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 26": [
+    "cb_26_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 23": [
     "cb_23_corrigé.pdf"
   ],
@@ -143,9 +146,15 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 24": [
+    "cb_24_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 10": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "Maths_1/Devoirs/concours_blanc/cb 25": [
+    "cb_25_corrigé.pdf"
   ],
   "Maths_1/Devoirs/concours_blanc/cb 17": [
     "Corrigé.pdf",
@@ -3779,6 +3788,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 26": [
+    "cb_26_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 23": [
     "cb_23_corrigé.pdf"
   ],
@@ -3805,9 +3817,15 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 24": [
+    "cb_24_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 10": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "./Maths_1/Devoirs/concours_blanc/cb 25": [
+    "cb_25_corrigé.pdf"
   ],
   "./Maths_1/Devoirs/concours_blanc/cb 17": [
     "Corrigé.pdf",
