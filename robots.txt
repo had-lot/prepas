@@ -1,2 +1,4 @@
 User-agent: *
-Sitemap: https://had-lot.github.io/prepas/sitemap.xml
+Allow: /
+
+Sitemap: https://github.iositemap.xml
