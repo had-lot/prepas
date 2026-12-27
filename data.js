@@ -262,6 +262,7 @@ window.INDEX_PDF = {
     "dm_5 corrigé.pdf",
     "dm_6 corrigé.pdf",
     "dm_7 _corrigé.pdf",
+    "dm_8_corrigé.pdf",
     "dm__2.pdf",
     "dm___4.pdf",
     "ds 1.pdf",
@@ -1195,6 +1196,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "Maths_1/Problemes/Problème 20": [
+    "Problème 20 corrigé.pdf"
+  ],
   "Maths_1/Problemes/Problème 11": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -1479,6 +1483,7 @@ window.INDEX_PDF = {
     "ds_1_Analyse_16_10_2026.pdf",
     "ds_2_analyse_30_10_2026.pdf",
     "ds_4_corrigé.pdf",
+    "ds_5_corrigé.pdf",
     "ملاحظة_هامة_جدا.pdf"
   ],
   "MPSI/Analyse/Devoirs/dm 2": [
@@ -1878,6 +1883,7 @@ window.INDEX_PDF = {
     "dm_1_algèbre_15_11_2026.pdf",
     "dm_2 corrigé.pdf",
     "dm_3_corrigé.pdf",
+    "dm_4_corrigé.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
     "ds_3_corrigé.pdf",
     "ds_n___1_le_06_11_2026.pdf"
@@ -3147,6 +3153,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "PCSI_PTSI/Archives/Devoirs/ds_2_2022": [
+    "ds_2_2022.pdf"
+  ],
   "PCSI_PTSI/Archives/Devoirs/ds 4": [
     "Corrigé.pdf",
     "Sujet.pdf"
@@ -3952,6 +3961,7 @@ window.INDEX_PDF_ALT = {
     "dm_5 corrigé.pdf",
     "dm_6 corrigé.pdf",
     "dm_7 _corrigé.pdf",
+    "dm_8_corrigé.pdf",
     "dm__2.pdf",
     "dm___4.pdf",
     "ds 1.pdf",
@@ -4885,6 +4895,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "./Maths_1/Problemes/Problème 20": [
+    "Problème 20 corrigé.pdf"
+  ],
   "./Maths_1/Problemes/Problème 11": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -5169,6 +5182,7 @@ window.INDEX_PDF_ALT = {
     "ds_1_Analyse_16_10_2026.pdf",
     "ds_2_analyse_30_10_2026.pdf",
     "ds_4_corrigé.pdf",
+    "ds_5_corrigé.pdf",
     "ملاحظة_هامة_جدا.pdf"
   ],
   "./MPSI/Analyse/Devoirs/dm 2": [
@@ -5568,6 +5582,7 @@ window.INDEX_PDF_ALT = {
     "dm_1_algèbre_15_11_2026.pdf",
     "dm_2 corrigé.pdf",
     "dm_3_corrigé.pdf",
+    "dm_4_corrigé.pdf",
     "ds_1_algèbre_30_09_2026.pdf",
     "ds_3_corrigé.pdf",
     "ds_n___1_le_06_11_2026.pdf"
@@ -6836,6 +6851,9 @@ window.INDEX_PDF_ALT = {
   "./PCSI_PTSI/Archives/Devoirs/ds 2": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "./PCSI_PTSI/Archives/Devoirs/ds_2_2022": [
+    "ds_2_2022.pdf"
   ],
   "./PCSI_PTSI/Archives/Devoirs/ds 4": [
     "Corrigé.pdf",
