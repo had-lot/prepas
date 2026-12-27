@@ -1,8 +1,6 @@
-cat << 'EOF' > maj.sh
 #!/bin/bash
 BASE="https://github.io"
 DATE=$(date +%Y-%m-%d)
-
 {
   echo '<?xml version="1.0" encoding="UTF-8"?>'
   echo '<urlset xmlns="http://sitemaps.org">'
@@ -14,7 +12,5 @@ DATE=$(date +%Y-%m-%d)
   done
   echo '</urlset>'
 } > sitemap.xml
-
 printf "User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n" > robots.txt
-echo "Fichiers generes avec succes !"
-EOF
+echo "OK : $(grep -c "<url>" sitemap.xml) liens dans sitemap.xml"
