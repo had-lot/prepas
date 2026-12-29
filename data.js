@@ -233,6 +233,7 @@ window.INDEX_PDF = {
     "Deux_séries_de_fonctions_trigonométriques_jumelles_traitées_indépendamment.pdf",
     "Devoir des Vacances corrigé.pdf",
     "Devoir personnel corrigé .pdf",
+    "Examen de révision VAD.pdf",
     "Facettes méconnues de la fonction Zêta de Riemann.pdf",
     "Le théorème de Heine est le plus important en analyse.pdf",
     "Paradoxes probabilistes.pdf",
@@ -270,6 +271,7 @@ window.INDEX_PDF = {
     "ds 4 corrigé.pdf",
     "ds_1_03 Novembre_2026.pdf",
     "ds_21_10_2026.pdf",
+    "ds_5_corrigé.pdf",
     "examen_1_ 8_12_2026.pdf",
     "problème_de_synthèse 2.pdf",
     "Étude_de_deux_séries_de_fonctions l'une alternée.pdf"
@@ -3939,6 +3941,7 @@ window.INDEX_PDF_ALT = {
     "Deux_séries_de_fonctions_trigonométriques_jumelles_traitées_indépendamment.pdf",
     "Devoir des Vacances corrigé.pdf",
     "Devoir personnel corrigé .pdf",
+    "Examen de révision VAD.pdf",
     "Facettes méconnues de la fonction Zêta de Riemann.pdf",
     "Le théorème de Heine est le plus important en analyse.pdf",
     "Paradoxes probabilistes.pdf",
@@ -3976,6 +3979,7 @@ window.INDEX_PDF_ALT = {
     "ds 4 corrigé.pdf",
     "ds_1_03 Novembre_2026.pdf",
     "ds_21_10_2026.pdf",
+    "ds_5_corrigé.pdf",
     "examen_1_ 8_12_2026.pdf",
     "problème_de_synthèse 2.pdf",
     "Étude_de_deux_séries_de_fonctions l'une alternée.pdf"
