@@ -163,6 +163,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 28": [
+    "cb_28_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 2": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -657,6 +660,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "Maths_1/Archives/Devoirs/Examen_2_2020_corrigé": [
+    "Examen_2_2020_corrigé.pdf"
+  ],
   "Maths_1/Archives/Devoirs/Concours Spécial 1988": [
     "Corrigé.pdf",
     "Sujet.pdf"
@@ -704,6 +710,9 @@ window.INDEX_PDF = {
   "Maths_1/Archives/Devoirs/Mines ponts 2004 Math MP": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "Maths_1/Archives/Devoirs/Examen_2_2015_corrigé": [
+    "Examen_2_2015_corrigé.pdf"
   ],
   "Maths_1/Archives/Devoirs/Concours Maroc TSI 2004": [
     "Corrigé.pdf",
@@ -1059,6 +1068,9 @@ window.INDEX_PDF = {
   "Maths_1/Archives/Devoirs/Concours Maroc TSI 2003": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "Maths_1/Archives/Devoirs/Examen_2_2019_corrigé": [
+    "Examen_2_2019_corrigé.pdf"
   ],
   "Maths_1/Archives/Devoirs/Mines 2005 PSI": [
     "Corrigé.pdf",
@@ -3880,6 +3892,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 28": [
+    "cb_28_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 2": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -4374,6 +4389,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "./Maths_1/Archives/Devoirs/Examen_2_2020_corrigé": [
+    "Examen_2_2020_corrigé.pdf"
+  ],
   "./Maths_1/Archives/Devoirs/Concours Spécial 1988": [
     "Corrigé.pdf",
     "Sujet.pdf"
@@ -4421,6 +4439,9 @@ window.INDEX_PDF_ALT = {
   "./Maths_1/Archives/Devoirs/Mines ponts 2004 Math MP": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "./Maths_1/Archives/Devoirs/Examen_2_2015_corrigé": [
+    "Examen_2_2015_corrigé.pdf"
   ],
   "./Maths_1/Archives/Devoirs/Concours Maroc TSI 2004": [
     "Corrigé.pdf",
@@ -4776,6 +4797,9 @@ window.INDEX_PDF_ALT = {
   "./Maths_1/Archives/Devoirs/Concours Maroc TSI 2003": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "./Maths_1/Archives/Devoirs/Examen_2_2019_corrigé": [
+    "Examen_2_2019_corrigé.pdf"
   ],
   "./Maths_1/Archives/Devoirs/Mines 2005 PSI": [
     "Corrigé.pdf",
