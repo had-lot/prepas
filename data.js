@@ -638,6 +638,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "Maths_1/Archives/Devoirs/Examen_2_2021_corrigé": [
+    "Examen_2_2021_corrigé.pdf"
+  ],
   "Maths_1/Archives/Devoirs/Banque PT 1999": [
     "Corrigé.pdf",
     "Sujet.pdf"
@@ -765,6 +768,9 @@ window.INDEX_PDF = {
   "Maths_1/Archives/Devoirs/ds 2 2017": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "Maths_1/Archives/Devoirs/Examen_2_2023_corrigé": [
+    "Examen_2_2023_corrigé.pdf"
   ],
   "Maths_1/Archives/Devoirs/ESSEC_1994": [
     "Corrigé.pdf",
@@ -2258,6 +2264,9 @@ window.INDEX_PDF = {
   "Maths_2/Archives/Devoirs/CCP 2004 MP": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "Maths_2/Archives/Devoirs/Examen_2_2022_corrigé": [
+    "Examen_2_2022_corrigé.pdf"
   ],
   "Maths_2/Archives/Devoirs/ENS_Lyon_2007": [
     "Corrigé.pdf",
@@ -4346,6 +4355,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Sujet.pdf"
   ],
+  "./Maths_1/Archives/Devoirs/Examen_2_2021_corrigé": [
+    "Examen_2_2021_corrigé.pdf"
+  ],
   "./Maths_1/Archives/Devoirs/Banque PT 1999": [
     "Corrigé.pdf",
     "Sujet.pdf"
@@ -4473,6 +4485,9 @@ window.INDEX_PDF_ALT = {
   "./Maths_1/Archives/Devoirs/ds 2 2017": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "./Maths_1/Archives/Devoirs/Examen_2_2023_corrigé": [
+    "Examen_2_2023_corrigé.pdf"
   ],
   "./Maths_1/Archives/Devoirs/ESSEC_1994": [
     "Corrigé.pdf",
@@ -5966,6 +5981,9 @@ window.INDEX_PDF_ALT = {
   "./Maths_2/Archives/Devoirs/CCP 2004 MP": [
     "Corrigé.pdf",
     "Sujet.pdf"
+  ],
+  "./Maths_2/Archives/Devoirs/Examen_2_2022_corrigé": [
+    "Examen_2_2022_corrigé.pdf"
   ],
   "./Maths_2/Archives/Devoirs/ENS_Lyon_2007": [
     "Corrigé.pdf",
