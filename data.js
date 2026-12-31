@@ -133,6 +133,9 @@ window.INDEX_PDF = {
   "Maths_1/Devoirs/concours_blanc/cb 22": [
     "cb_22 corrigé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 31": [
+    "cb_31_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 29": [
     "cb_29_corrigé.pdf"
   ],
@@ -1199,6 +1202,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Problemes/Problème 21": [
+    "Énoncé et corrigé.pdf"
+  ],
   "Maths_1/Problemes/Problème 7": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -2113,6 +2119,7 @@ window.INDEX_PDF = {
     "Énoncé.pdf"
   ],
   "Maths_2/Devoirs/2026_2027": [
+    "Concous_Polynômes orthogonaux.pdf",
     "Corrigé dm _ 6.pdf",
     "Corrigé_de_sujet_de_révision_de_Maths_2_MP.pdf",
     "Corrigé_dm__4 Maths 2.pdf",
@@ -2123,6 +2130,7 @@ window.INDEX_PDF = {
     "Corrigé_du_problème___Théorèmes_de_Sylow.pdf",
     "Corrigé_du_problème_sur_les_anneaux.pdf",
     "Examen du 11_12_2026 corrigé.pdf",
+    "Inégalités de Landau-Kolmogorov.pdf",
     "Le théorème spectral.pdf",
     "Nombres algébriques_nombres transcendants.pdf",
     "Problème_sur_les_anneaux.pdf",
@@ -3868,6 +3876,9 @@ window.INDEX_PDF_ALT = {
   "./Maths_1/Devoirs/concours_blanc/cb 22": [
     "cb_22 corrigé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 31": [
+    "cb_31_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 29": [
     "cb_29_corrigé.pdf"
   ],
@@ -4934,6 +4945,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Problemes/Problème 21": [
+    "Énoncé et corrigé.pdf"
+  ],
   "./Maths_1/Problemes/Problème 7": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -5848,6 +5862,7 @@ window.INDEX_PDF_ALT = {
     "Énoncé.pdf"
   ],
   "./Maths_2/Devoirs/2026_2027": [
+    "Concous_Polynômes orthogonaux.pdf",
     "Corrigé dm _ 6.pdf",
     "Corrigé_de_sujet_de_révision_de_Maths_2_MP.pdf",
     "Corrigé_dm__4 Maths 2.pdf",
@@ -5858,6 +5873,7 @@ window.INDEX_PDF_ALT = {
     "Corrigé_du_problème___Théorèmes_de_Sylow.pdf",
     "Corrigé_du_problème_sur_les_anneaux.pdf",
     "Examen du 11_12_2026 corrigé.pdf",
+    "Inégalités de Landau-Kolmogorov.pdf",
     "Le théorème spectral.pdf",
     "Nombres algébriques_nombres transcendants.pdf",
     "Problème_sur_les_anneaux.pdf",
