@@ -303,6 +303,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_2/Devoirs/cb13": [
+    "cb3_corrigé.pdf"
+  ],
   "Maths_2/Devoirs/dm 4": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -315,9 +318,18 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_2/Devoirs/cb11": [
+    "Concours blanc Maths 2 corrigé.pdf"
+  ],
+  "Maths_2/Devoirs/cb14": [
+    "cb4_corrigé.pdf"
+  ],
   "Maths_2/Devoirs/dm 1": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "Maths_2/Devoirs/cb12": [
+    "cb_2_corrigé.pdf"
   ],
   "Maths_2/Devoirs/dm 2": [
     "Corrigé.pdf",
@@ -1163,7 +1175,9 @@ window.INDEX_PDF = {
     "Résultas_classiques.pdf",
     "Sommation_par_paquets_matricielles.pdf",
     "Sur les pas de Camile Jordan.pdf",
+    "Sur les pas de Cantor.pdf",
     "Sur les pas de Lipschitz.pdf",
+    "Sur les pas des Bernoulli.pdf",
     "Sur_les_pas_de_Cauchy.pdf",
     "Sur_les_pas_de_David_Hilbert.pdf",
     "Sur_les_pas_de_Pafnouti_Tchebychev.pdf",
@@ -1389,6 +1403,9 @@ window.INDEX_PDF = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "Maths_1/Devoirs/concours_blanc/cb 32": [
+    "cb32_corrigé.pdf"
+  ],
   "Maths_1/Devoirs/concours_blanc/cb 19": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -1534,7 +1551,9 @@ window.INDEX_PDF = {
     "Devoir personnel corrigé .pdf",
     "Examen de révision VAD.pdf",
     "Facettes méconnues de la fonction Zêta de Riemann.pdf",
+    "Le thèorème des nombres premiers.pdf",
     "Le théorème de Heine est le plus important en analyse.pdf",
+    "Les trois théorèmes de Mertens.pdf",
     "Paradoxes probabilistes.pdf",
     "Problème corrigé sur les séries de Lambert.pdf",
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
@@ -4056,6 +4075,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_2/Devoirs/cb13": [
+    "cb3_corrigé.pdf"
+  ],
   "./Maths_2/Devoirs/dm 4": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -4068,9 +4090,18 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_2/Devoirs/cb11": [
+    "Concours blanc Maths 2 corrigé.pdf"
+  ],
+  "./Maths_2/Devoirs/cb14": [
+    "cb4_corrigé.pdf"
+  ],
   "./Maths_2/Devoirs/dm 1": [
     "Corrigé.pdf",
     "Énoncé.pdf"
+  ],
+  "./Maths_2/Devoirs/cb12": [
+    "cb_2_corrigé.pdf"
   ],
   "./Maths_2/Devoirs/dm 2": [
     "Corrigé.pdf",
@@ -4916,7 +4947,9 @@ window.INDEX_PDF_ALT = {
     "Résultas_classiques.pdf",
     "Sommation_par_paquets_matricielles.pdf",
     "Sur les pas de Camile Jordan.pdf",
+    "Sur les pas de Cantor.pdf",
     "Sur les pas de Lipschitz.pdf",
+    "Sur les pas des Bernoulli.pdf",
     "Sur_les_pas_de_Cauchy.pdf",
     "Sur_les_pas_de_David_Hilbert.pdf",
     "Sur_les_pas_de_Pafnouti_Tchebychev.pdf",
@@ -5142,6 +5175,9 @@ window.INDEX_PDF_ALT = {
     "Corrigé.pdf",
     "Énoncé.pdf"
   ],
+  "./Maths_1/Devoirs/concours_blanc/cb 32": [
+    "cb32_corrigé.pdf"
+  ],
   "./Maths_1/Devoirs/concours_blanc/cb 19": [
     "Corrigé.pdf",
     "Énoncé.pdf"
@@ -5287,7 +5323,9 @@ window.INDEX_PDF_ALT = {
     "Devoir personnel corrigé .pdf",
     "Examen de révision VAD.pdf",
     "Facettes méconnues de la fonction Zêta de Riemann.pdf",
+    "Le thèorème des nombres premiers.pdf",
     "Le théorème de Heine est le plus important en analyse.pdf",
+    "Les trois théorèmes de Mertens.pdf",
     "Paradoxes probabilistes.pdf",
     "Problème corrigé sur les séries de Lambert.pdf",
     "Problème corrigé Étude_d_une_série_factorielle.pdf",
